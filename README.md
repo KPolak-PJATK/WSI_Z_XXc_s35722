@@ -1,1 +1,2 @@
 # README
+Zadanie z GITa.
